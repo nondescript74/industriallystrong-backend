@@ -1,5 +1,11 @@
+# z.industriallystrong.com
+# Z, 7 Dec 2026: open "Home and projects only" to search. The home page, About and Projects
+# may be indexed. Every story page stays direct-link only: it is disallowed here and keeps its
+# own noindex tag.
 User-agent: *
+Allow: /$
+Allow: /index.html
+Allow: /about.html
+Allow: /projects.html
+Allow: /public/styles.css
 Disallow: /
-
-# Industrially Strong — not for public indexing
-# Direct links only
